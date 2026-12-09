@@ -1,0 +1,16 @@
+[package]
+name = "path_tracer"
+version = "0.1.0"
+edition = "2024"
+description = "A physically based Monte Carlo path tracer written from scratch in Rust, with no dependencies"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+debug = false
+codegen-units = 1
+lto = true
+
+[profile.test]
+opt-level = 3
